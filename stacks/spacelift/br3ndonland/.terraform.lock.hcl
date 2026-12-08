@@ -2,20 +2,20 @@
 # Manual edits may be lost in future updates.
 
 provider "registry.opentofu.org/spacelift-io/spacelift" {
-  version     = "1.61.0"
+  version     = "1.62.0"
   constraints = ">= 1.0.0, < 2.0.0"
   hashes = [
-    "h1:E0RLvtaTG3gtWgN1SXubtd9YGbfmpynq+QkjVZ8PF8k=",
-    "h1:L+lwDgB9JrzHkxKYT6dmeYm+ce8Ut8j/aJpNZCJrZPM=",
-    "h1:NBxy/1pjntcaCqiL9ClRYiGJEOJ94zct8G0lkcxyUSM=",
-    "h1:Y9Yuz75uBR+vZTR1rE1smYDcBjfKe7O7wsQaswYR4Sc=",
-    "h1:ZrmTUTh0Q6r8/lrFS5EwxdvM/ZQde78KCgwdC29Rwzw=",
-    "h1:eFQOa3PPlsSLgRmhXSsCum8r4rcq3iCyzcNpsRjOZdg=",
-    "zh:042b73432db8c94c5967a5f917bbc13b95f7ae7adfdca34e8048c1bf1475923b",
-    "zh:0c10b43e7e80226bffc5fe96992663ee1d9cc9c4d28cb25fe206e4ae3623b06c",
-    "zh:1345acd730cd384f04f21c9a22b40193ab88cb1f5549527fa3b5edb37d07cbc9",
-    "zh:43fe4dbac5ff9d4ec506e666f9a38869b7f45b2dfea60d065efefd15d616d0a5",
-    "zh:6c3976f40a7db09a5313cba301fdd8effb1f73e3ddf63d2f53c2a57a9ac9bf07",
-    "zh:70d82c30fe206831b992e0c536a48b9cb9eecd40f0bd9d6c73b2ce663ff7ee11",
+    "h1:7TjZSK56xDMIKJS9Hvflf+9fVl03dlkQLgfXQG9bA3c=",
+    "h1:9pIXkYe+/3fax+moSHq6sXTQh8LOwbw8dD/p7kSc0kc=",
+    "h1:MpF0b8hq8BXGka4KDBxHgh9HxcTsDAJ72+AHt1UE0mw=",
+    "h1:PRplIZndDzhsutuEaOi2cYhJJmnUTOk6yVqJak9QuBg=",
+    "h1:RKDJC0QJuzG4Df2z8VmK+myGWMcI7WE3Ns38OQuREFw=",
+    "h1:US0Vvk6Kp1/46LWLyD/NflQdOdgDOMZU7esezoNmbjY=",
+    "zh:86e0128f25c2ffe24ce7c20242434fe0ed890d8b0036bcc93d4c3bedb6f371fd",
+    "zh:a7f54e63e0623bc3284a6631e08c2f829302d149fe93b8b51a84aa351af3233a",
+    "zh:ab6901f2de9db28d832b9904883a8e02bfe74e8c945eff4e9518b3d8f0550f34",
+    "zh:c4a3a59e14da320b5d24f60c790abf049a6a181d30af64357bf4ed224e6f1f43",
+    "zh:d6d3e23617afccd2396fa271fb59f6661904229e37b6d2e842785f7e50910dd0",
+    "zh:fe1ada61e56e0ab484d965dde038a64f5c79d38c0b6dc8b175819dc8bdfce89b",
   ]
 }
