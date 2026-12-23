@@ -71,7 +71,7 @@ opentofu = "prefix:1.13"
 # renovate: datasource=github-releases depName=koalaman/shellcheck
 shellcheck = "prefix:0.11"
 # renovate: datasource=github-releases depName=mvdan/sh
-shfmt = "prefix:3.14"
+shfmt = "prefix:3.15"
 # non-registry tools from specific backends
 # renovate: datasource=npm depName=prettier
 "npm:prettier" = "prefix:3"
